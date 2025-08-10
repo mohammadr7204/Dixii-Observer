@@ -1,0 +1,17 @@
+donut-irs-tax-docs-classifier/
+uploads/
+processed/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+.DS_Store
+.env
+.venv/
+venv/
+.pytype/
+.mypy_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
